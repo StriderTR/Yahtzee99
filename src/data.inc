@@ -1,0 +1,189 @@
+*********************************************************************
+* data.inc  -  tables and strings
+*********************************************************************
+BITTAB DATA 1,2,4,8,16,32
+XBASE  DATA 32,72,112,152,192
+ARC    BYTE 0,3,6,8,8,6,3,0
+WAVE   BYTE 0,1,3,5,7,9,10,11,12,11,10,9,7,5,3,1
+SHIM   DATA >0FE6,>0FF9,>0FFD,>0FF9,>0FE6,>0ED4,>0EC3,>0ED4
+SHIM2  DATA >0E92,>0EA3,>0FC4,>0EA3,>0E92,>0D81,>0C70,>0D81
+
+ROWTAB DATA S_R0,S_R1,S_R2,S_R3,S_R4,S_R5,S_R6,S_R7
+       DATA S_R8,S_R9,S_R10,S_R11,S_R12,S_R13,S_R14,S_R15
+KEYSTR DATA S_K1,S_K2,S_K3,S_K4,S_K5
+
+MENU1  DATA S_M1T,S_M1A,S_M1B,S_M1H0,S_M1H1
+MENU2  DATA S_M2T,S_M2A,S_M2B,S_M2H0,S_M2H1
+MENU3  DATA S_M3T,S_M3A,S_M3B,S_M1H0,S_M3H1
+
+S_TITLE TEXT '* YAHTZEE 99 *'
+       BYTE 0
+S_CATEG TEXT 'CATEGORY'
+       BYTE 0
+S_HP1  TEXT ' P1 '
+       BYTE 0
+S_HP2  TEXT ' P2 '
+       BYTE 0
+S_R0   TEXT 'ONES'
+       BYTE 0
+S_R1   TEXT 'TWOS'
+       BYTE 0
+S_R2   TEXT 'THREES'
+       BYTE 0
+S_R3   TEXT 'FOURS'
+       BYTE 0
+S_R4   TEXT 'FIVES'
+       BYTE 0
+S_R5   TEXT 'SIXES'
+       BYTE 0
+S_R6   TEXT 'UPPER BONUS'
+       BYTE 0
+S_R7   TEXT '3 OF A KIND'
+       BYTE 0
+S_R8   TEXT '4 OF A KIND'
+       BYTE 0
+S_R9   TEXT 'FULL HOUSE'
+       BYTE 0
+S_R10  TEXT 'SM STRAIGHT'
+       BYTE 0
+S_R11  TEXT 'LG STRAIGHT'
+       BYTE 0
+S_R12  TEXT 'YAHTZEE'
+       BYTE 0
+S_R13  TEXT 'CHANCE'
+       BYTE 0
+S_R14  TEXT 'YZ BONUS'
+       BYTE 0
+S_R15  TEXT 'TOTAL'
+       BYTE 0
+S_PL1  TEXT 'PLAYER 1'
+       BYTE 0
+S_PL2  TEXT 'PLAYER 2'
+       BYTE 0
+S_ROUND TEXT 'ROUND'
+       BYTE 0
+S_ROLLS TEXT 'ROLLS'
+       BYTE 0
+S_OF13 TEXT '/13'
+       BYTE 0
+S_BTNON TEXT '\ ROLL  '
+       BYTE 0
+S_BTNOFF TEXT '  ROLL  '
+       BYTE 0
+S_BTNDIS TEXT '  ----  '
+       BYTE 0
+S_H1   TEXT '1-5 HOLD'
+       BYTE 0
+S_H2   TEXT 'E/X MOVE'
+       BYTE 0
+S_H3   TEXT 'ENTER OK'
+       BYTE 0
+S_MBLK TEXT '        '
+       BYTE 0
+S_MYZ  TEXT 'YAHTZEE!'
+       BYTE 0
+S_MROLL TEXT 'ROLL!   '
+       BYTE 0
+S_MFIRST TEXT 'ROLL 1ST'
+       BYTE 0
+S_MPICK TEXT 'PICK ONE'
+       BYTE 0
+S_HOLD TEXT 'HOLD'
+       BYTE 0
+S_BLK4 TEXT '    '
+       BYTE 0
+S_K1   TEXT '  1 '
+       BYTE 0
+S_K2   TEXT '  2 '
+       BYTE 0
+S_K3   TEXT '  3 '
+       BYTE 0
+S_K4   TEXT '  4 '
+       BYTE 0
+S_K5   TEXT '  5 '
+       BYTE 0
+S_SUB1 TEXT 'ENHANCED FOR PICO9918 / F18A'
+       BYTE 0
+S_SUB2 TEXT 'A DICE GAME FOR THE TI-99/4A'
+       BYTE 0
+S_CRED TEXT 'FIRE START   FCTN+7 HELP'
+       BYTE 0
+S_CR1  TEXT 'CREATED BY: THE CLASSIC GEEK'
+       BYTE 0
+S_CR2  TEXT 'AND CLAUDE 2026'
+       BYTE 0
+S_QA   TEXT 'QUIT TO THE TITLE SCREEN?'
+       BYTE 0
+S_QB   TEXT 'Y = YES, QUIT'
+       BYTE 0
+S_QC   TEXT 'N = NO, KEEP PLAYING'
+       BYTE 0
+HPTAB  DATA B1_HELP0,B1_HELP1,B1_HELP2
+S_PRESS TEXT 'PRESS FIRE OR ENTER'
+       BYTE 0
+S_PRESSB TEXT '                   '
+       BYTE 0
+S_M1T  TEXT 'HOW MANY PLAYERS?'
+       BYTE 0
+S_M1A  TEXT '1 PLAYER'
+       BYTE 0
+S_M1B  TEXT '2 PLAYERS'
+       BYTE 0
+S_M1H0 TEXT 'BEAT YOUR OWN BEST SCORE'
+       BYTE 0
+S_M1H1 TEXT 'TAKE TURNS - HIGH TOTAL WINS'
+       BYTE 0
+S_M3T  TEXT 'ONE PLAYER GAME'
+       BYTE 0
+S_M3A  TEXT 'SOLO'
+       BYTE 0
+S_M3B  TEXT 'VS COMPUTER'
+       BYTE 0
+S_M3H1 TEXT 'PLAY THE COMPUTER'
+       BYTE 0
+S_M2T  TEXT 'CHOOSE GAME MODE'
+       BYTE 0
+S_M2A  TEXT 'REGULAR'
+       BYTE 0
+S_M2B  TEXT 'CHALLENGE'
+       BYTE 0
+S_M2H0 TEXT 'EACH PLAYER ROLLS OWN DICE'
+       BYTE 0
+S_M2H1 TEXT 'BOTH START WITH THE SAME ROLL'
+       BYTE 0
+S_GO   TEXT 'GAMEOVER'
+       BYTE 0
+S_P1   TEXT 'P1'
+       BYTE 0
+S_P2   TEXT 'P2'
+       BYTE 0
+S_WIN1 TEXT 'P1 WINS!'
+       BYTE 0
+S_WIN2 TEXT 'P2 WINS!'
+       BYTE 0
+S_P1C  TEXT 'YOU'
+       BYTE 0
+S_P2C  TEXT 'COM'
+       BYTE 0
+S_WIN1C TEXT 'YOU WIN!'
+       BYTE 0
+S_WIN2C TEXT 'COM WINS'
+       BYTE 0
+S_HP1C TEXT ' YOU'
+       BYTE 0
+S_HP2C TEXT ' COM'
+       BYTE 0
+S_PL2C TEXT 'COMPUTER'
+       BYTE 0
+S_TIE  TEXT ' TIE!   '
+       BYTE 0
+S_SOLO TEXT 'AGAIN?  '
+       BYTE 0
+S_AGAIN TEXT 'FIRE=NEW'
+       BYTE 0
+S_NF1  TEXT 'NEEDS PICO9918 OR F18A'
+       BYTE 0
+       EVEN
+
+* par scores for the computer: expected points per box (3 of each face in the upper section)
+       EVEN

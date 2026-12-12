@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0,'tools')
+import ti99
+rom=open('out/yahtzee99.bin','rb').read()
+S={l.split()[0]:int(l.split()[1],16) for l in open('out/symbols.txt') if len(l.split())==2}
+m=ti99.TI99(rom); m.start(S['START'])
+def press(*ks,hold=4,after=8):
+    m.keys=set(ks); m.run_frames(hold); m.keys=set(); m.run_frames(after)
+def shot(n):
+    img,bd=m.vdp.render(); ti99.save_png(img,'out/n_%s.png'%n,2)
+def scrn(): return m.rw(S['SCRN'])
+m.run_frames(60); shot('title')
+press('FCTN','7',after=10); shot('help1')
+press('ENTER'); shot('help2')
+press('ENTER'); shot('help3')
+press('ENTER',after=15); shot('title_back'); print('after help: SCRN',scrn())
+press('Q'); print('Q on title -> SCRN',scrn())
+press('J1FIRE',after=40); print('menu SCRN',scrn()); shot('menu')
+press('Q',after=60); print('Q on menu -> SCRN',scrn())
+press('J1FIRE',after=40); press('1',after=40); press('1',after=40); print('game SCRN',scrn())
+press('ENTER',after=100)
+press('Q',after=10); shot('confirm'); print('confirm shown, SCRN',scrn())
+press('N',after=15); shot('after_N'); print('after N, round',m.rw(S['ROUND']),'SCRN',scrn())
+press('FCTN','7',after=10); shot('help_in_game'); press('Q',after=15); shot('game_back')
+press('Q',after=10); press('Y',after=80); print('after Y SCRN',scrn()); shot('after_Y')
+print('unmapped',m.unmapped,'bank',m.bank)
