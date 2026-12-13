@@ -2,6 +2,8 @@
 
 A modern take on the 1979 dice classic for the Texas Instruments TI-99/4A, made for the PICO9918 and F18A.
 
+<p align="center"><img src="https://stridertr.github.io/ClassicGeekSoftware/yahtzee99.jpg" alt="Yahtzee 99 screenshot"></p>
+
 ## Download
 
 **[Get the latest release](https://github.com/StriderTR/Yahtzee99/releases/latest)**
