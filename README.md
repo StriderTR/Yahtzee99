@@ -38,7 +38,7 @@ This build is confirmed on a PicoPEB with a PICO9918 and FinalGROM 99.
 
 ## The computer player
 
-For each way of holding the dice, the computer tries a set of sample re-rolls, scores each result against the open boxes and keeps the hold with the best average. In simulated solo games it averages about 236 points. Several different play styles for the computer were tested in simulation, over 300,000 in fact, to make playing the computer as challenging as possible for the platform. This makes the game more challenging than the 1979 classic.
+For each way of holding the dice, the computer tries a set of sample re-rolls, scores each result against the open boxes and keeps the hold with the best average. In simulated solo games it averages about 236 points. Several different play styles for the computer were tested in simulation using a C simulator created by Claude, over 300,000 in fact, to make playing the computer as challenging as possible for the platform. This makes the game more challenging than the 1979 classic.
 
 ## Building from source
 
