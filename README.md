@@ -23,7 +23,7 @@ Please see the PDF manual for detailed instructions.
 
 The game is a single 32K banked cartridge image, `YAHTZEEVS9-8.bin`. Keep the `-8` in the file name.
 
-This build is confirmed on a PicoPEB with a PICO9918. FinalGROM99 testing is pending.
+This build is confirmed on a PicoPEB with a PICO9918 and FinalGROM 99.
 
 ## Controls
 
@@ -38,7 +38,7 @@ This build is confirmed on a PicoPEB with a PICO9918. FinalGROM99 testing is pen
 
 ## The computer player
 
-For each way of holding the dice, the computer tries a set of sample re-rolls, scores each result against the open boxes and keeps the hold with the best average. In simulated solo games it averages about 212 points.
+For each way of holding the dice, the computer tries a set of sample re-rolls, scores each result against the open boxes and keeps the hold with the best average. In simulated solo games it averages about 236 points. Several different play styles for the computer were tested in simulation, over 300,000 in fact, to make playing the computer as challenging as possible for the platform. This makes the game more challenging than the 1979 classic.
 
 ## Building from source
 
