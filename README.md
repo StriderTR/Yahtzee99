@@ -10,6 +10,8 @@ A modern take on the 1979 dice classic for the Texas Instruments TI-99/4A, made 
 
 Please see the PDF manual for detailed instructions.
 
+Looking for the NES version? See [Yahtzee 99 NES Edition](https://github.com/StriderTR/Yahtzee99NES).
+
 ## Ways to play
 
 - **Solo:** beat your own best score
